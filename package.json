@@ -38,7 +38,7 @@
   "license": "AGPL-3.0",
   "devDependencies": {
     "prettier": "^3.9.10",
-    "shadow-claw": "^1.73.8"
+    "shadow-claw": "^1.73.9"
   },
   "overrides": {
     "@firebase/firestore": {
