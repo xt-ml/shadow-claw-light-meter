@@ -1,7 +1,7 @@
 ---
 title: "Bluegiga BLE112 BGAPI Protocol"
-created: "2026-11-03T11:50:00Z"
-updated: "2026-11-03T11:50:00Z"
+created: "1970-01-01T00:00:00Z"
+updated: "1970-01-01T00:00:00Z"
 slug: "ble112-bgapi"
 ---
 
